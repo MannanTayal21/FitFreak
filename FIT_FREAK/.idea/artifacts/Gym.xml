@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Gym">
+    <output-path>$PROJECT_DIR$/../AD-JAVA</output-path>
+    <root id="archive" name="Gym.jar">
+      <element id="module-output" name="FIT_FREAK" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../../DESKTOP FOLDER-2/mysql-connector-j-9.2.0/mysql-connector-j-9.2.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
